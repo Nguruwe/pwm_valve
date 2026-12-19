@@ -23,8 +23,10 @@ enum BtnIndex { BTN_RIGHT = 0, BTN_UP = 1, BTN_SELECT = 2, BTN_DOWN = 3, BTN_LEF
 // MAX31865 (SPI: D10 CS, D11 MOSI, D12 MISO, D13 SCK)
 #define MAX_CS        10
 Adafruit_MAX31865 maxThermo = Adafruit_MAX31865(MAX_CS);
-#define RREF          4300.0
-#define RNOMINAL      1000.0
+// #define RREF          4300.0 // (PT1000)
+#define RREF          430.0 // (PT100)
+// #define RNOMINAL      1000.0 // (PT1000)
+#define RNOMINAL      100.0 // (PT100)
 
 // DS18B20
 OneWire oneWire(ONE_WIRE_BUS);
